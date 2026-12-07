@@ -1,7 +1,7 @@
 <p align="left">
-  Backend, security, and product engineer based in Addis Ababa, Ethiopia (UTC+3).<br />
-  I build the systems products run on: APIs, data, and defenses, then ship the interface that makes them feel simple.<br />
-  Currently building WAF and developer tooling. Open to remote backend, security, and product roles.
+ - Backend, security, and product engineer based in Addis Ababa, Ethiopia (UTC+3).<br />
+ - I build the systems products run on: APIs, data, and defenses, then ship the interface that makes them feel simple.<br />
+ - Currently building WAF and developer tooling. Open to remote backend, security, and product roles.
 </p>
 
 <div align="left">
