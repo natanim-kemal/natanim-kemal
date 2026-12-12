@@ -1,13 +1,14 @@
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=natanim-kemal&label=Profile%20views&color=0e75b6&style=flat" alt="natanim-kemal" /> </p>
 <p align="left">
- - Backend, security, and product engineer based in Addis Ababa, Ethiopia (UTC+3).<br />
- - I build the systems products run on: APIs, data, and defenses, then ship the interface that makes them feel simple.<br />
- - Currently building WAF and developer tooling. Open to remote backend, security, and product roles.
+  Backend, security, and product engineer based in Addis Ababa, Ethiopia (UTC+3).<br />
+  I build the systems products run on: APIs, data, and defenses, then ship the interface that makes them feel simple.<br />
+  Currently building WAF and developer tooling. Open to remote backend, security, and product roles.
 </p>
 
 <div align="left">
 
   <div style="margin: 20px 0; text-align: left;">
-  <a href="https://www.natanim.dev/" target="_blank" rel="noopener">
+  <a href="https://www.natanim.com/" target="_blank" rel="noopener">
     <img src="https://twemoji.maxcdn.com/v/latest/svg/1f310.svg" alt="Website" style="width:1.3em; height:1.3em; vertical-align:middle; margin-right:28px;">
   </a>
 
